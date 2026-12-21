@@ -61,15 +61,15 @@
   "devDependencies": {
     "@types/node": "26.6.12",
     "@types/npm-registry-fetch": "8.0.9",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/semver": "7.8.0",
     "@types/validate-npm-package-name": "4.0.2",
     "ink-testing-library": "4.0.0",
-    "oxfmt": "~0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "~0.83.0",
+    "oxlint": "1.98.0",
     "publint": "0.3.25",
     "tsdown": "0.23.10",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
 }
